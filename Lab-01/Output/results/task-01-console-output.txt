@@ -1,0 +1,14 @@
+Title: Google
+URL: https://www.google.com/
+
+Title: Wikipedia
+URL: https://www.wikipedia.org/
+
+Title: GitHub · GitHub
+URL: https://github.com/
+
+After going back twice:
+Title: Google
+
+After going forward once:
+Title: Wikipedia

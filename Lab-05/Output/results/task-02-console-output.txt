@@ -1,0 +1,11 @@
+Implicit Wait:
+Element located: Will enable 5 seconds
+Time taken: 0.02 seconds
+
+Explicit Wait:
+Element located: Color Change
+Time taken: 0.04 seconds
+
+Comparison:
+Implicit Wait: 0.02 seconds
+Explicit Wait: 0.04 seconds

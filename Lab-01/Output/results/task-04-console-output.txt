@@ -1,0 +1,16 @@
+First website:
+Title: Google
+URL: https://www.google.com/
+
+Second website:
+Title: Wikipedia
+URL: https://www.wikipedia.org/
+
+After going back:
+Title: Google
+
+After going forward:
+Title: Wikipedia
+
+After refresh:
+Title: Wikipedia

@@ -1,0 +1,3 @@
+Selected by visible text ('Blue') : Blue
+Selected by index (2) : Green
+Selected by value ('4') : Purple

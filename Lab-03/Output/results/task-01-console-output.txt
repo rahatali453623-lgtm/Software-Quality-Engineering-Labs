@@ -1,0 +1,6 @@
+--- Exercise 3: Verification Results ---
+First Name : Ubaid
+Last Name : Abid
+Email : ubaid.abid@example.com
+Gender Male: True
+Mobile : 0300123456

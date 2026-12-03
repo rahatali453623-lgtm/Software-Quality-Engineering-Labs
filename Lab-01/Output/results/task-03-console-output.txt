@@ -1,0 +1,3 @@
+Title before refresh: Google
+Title after refresh: Google
+Title remained the same before and after refresh.

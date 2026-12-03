@@ -1,0 +1,4 @@
+Initial checkbox state: False
+State after 1st click : True
+State after 2nd click : False
+Verification Passed: Checkbox toggled and returned to original state.

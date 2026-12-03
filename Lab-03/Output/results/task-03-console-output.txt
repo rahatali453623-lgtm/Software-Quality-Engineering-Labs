@@ -1,0 +1,3 @@
+After selecting Male -> Male: True | Female: False | Other: False
+After selecting Female -> Male: False | Female: True | Other: False
+Verification Passed: Only one radio option remains selected in the group.

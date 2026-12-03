@@ -1,0 +1,6 @@
+1. Simple Alert Text: You clicked a button
+2. Confirm Dialog Text: Do you confirm action?
+   Confirm Page Result: You selected Cancel
+3. Prompt Dialog Text: Please enter your name
+   Prompt Page Response: You entered Ubaid Abid
+Verification Successful: Name appears in the prompt response.

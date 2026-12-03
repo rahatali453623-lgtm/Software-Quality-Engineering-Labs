@@ -1,0 +1,13 @@
+Total text inputs found: 12
+Input identifying attribute (id): tnb-google-search-input
+Input identifying attribute (id): filter-tutorials-input
+Input identifying attribute (id): filter-references-input
+Input identifying attribute (id): filter-exercises-input
+Input identifying attribute (id): filter-certified-input
+Input identifying attribute (id): filter-services-input
+Input identifying attribute (id): fname
+Input identifying attribute (id): lname
+Input identifying attribute (id):
+Input identifying attribute (id):
+Input identifying attribute (id):
+Input identifying attribute (id):
